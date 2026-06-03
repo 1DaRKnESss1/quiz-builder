@@ -56,6 +56,12 @@ npx prisma generate
 npx prisma migrate dev --name init
 ```
 
+Optionally seed the database with a sample quiz:
+
+```bash
+npx prisma db seed
+```
+
 Start the development server:
 
 ```bash
